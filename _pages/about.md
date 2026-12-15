@@ -12,6 +12,7 @@ I completed my Bachelor's and Master's degree in Engineering Cybernetics at the 
 Currently, my [research](research) mostly focuses on combining these tools with methods from statistical learning theory to characterize the uncertainty and statistical hardness of data-driven methods for dynamical systems. 
 
 # News
+- [10/2026] Our paper [<i>Finite-Sample LTI System Identification from a Misspecified Finite Model Set</i>](publication/2026-ID-misspecified) is now on arXiv.
 - [03/2026] Our paper [<i>End-to-end guarantees for indirect data-driven control of bilinear systems with finite stochastic data</i>](publication/2024-bilinear-end-to-end) has been accepted for publication in [<i>Automatica</i>](https://www.sciencedirect.com/science/article/pii/S0005109826000920).
 - [01/2026] Our paper [<i>High Effort, Low Gain: Fundamental Limits of Active Learning for Linear Dynamical Systems</i>](/publication/2025-high-effort-low-gain) was accepted for spotlight presentation (2.5%) at [<i>AISTATS</i>](https://virtual.aistats.org/Conferences/2026)
 - [12/2025] I am attending [<i>CDC 2025</i>](https://cdc2025.ieeecss.org/) to present our recent paper [<i>Hidden Convexity in Active Learning: A Convexified Online Input Design for ARX Systems</i>](/publication/2025-hidden-convexity-active-learning).
