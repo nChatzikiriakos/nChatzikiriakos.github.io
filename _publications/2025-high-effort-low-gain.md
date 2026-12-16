@@ -8,5 +8,5 @@ link: 'https://raw.githubusercontent.com/mlresearch/v300/main/assets/chatzikiria
 github: 'https://github.com/col-tasas/2025-high-effort-low-gain'
 talk: '/files/pdf/research/talks/slides_AISTATS_high_effort_low_gain.pdf'
 poster: '/files/pdf/research/talks/poster_AISTATS_high_effort_low_gain.pdf'
-citation: 'Chatzikiriakos, N., Jamieson, K., Iannelli, A. (2026) <i>Proceedings of The 29th International Conference on Artificial Intelligence and Statistics</i>
+citation: 'Chatzikiriakos, N., Jamieson, K., Iannelli, A. (2026) <i>Proceedings of The 29th International Conference on Artificial Intelligence and Statistics</i>'
 ---

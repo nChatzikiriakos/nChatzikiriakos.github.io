@@ -6,5 +6,5 @@ excerpt: 'We consider the problem of finite-sample identification of an unknown 
 date: 2026-11-01
 link: 'https://arxiv.org/abs/2610.40387' 
 github: 'https://github.com/col-tasas/2026-misspecified-identification'
-citation: 'Chatzikiriakos, N., Iannelli, A. (2026) <i>arXic</i>2610.40387'
+citation: 'Chatzikiriakos, N., Iannelli, A. (2026) <i>arXiv</i> 2610.40387'
 ---
